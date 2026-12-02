@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Epoche · Dimora storica a Castelvento — Progetto concept</title>
+  <meta name="description" content="Progetto concept: duemila anni sulla stessa piazza di un borgo marchigiano immaginario.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#dopo">Salta il viaggio nel tempo</a>
+
+  <div class="concept-badge" role="note">Progetto concept<span class="badge-more"> · luogo e struttura inventati</span></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Epoche, torna all'inizio">Epoche</a>
+    <span class="place">Castelvento · Marche</span>
+  </header>
+
+  <!-- Viaggio: la pista lunga che si scorre, il palco resta fermo -->
+  <section class="track" id="viaggio" aria-label="Duemila anni sulla stessa piazza">
+    <div class="stage">
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="intro" data-intro>
+        <p class="eyebrow">Una piazza, duemila anni</p>
+        <h1 class="intro-title">Prima di essere<br><em>una dimora,</em><br>è stata tutto il resto.</h1>
+        <p class="hint"><span class="hint-line" aria-hidden="true"></span>Scorri per attraversare il tempo</p>
+      </div>
+
+      <div class="year" aria-live="off">
+        <div class="year-digits" data-year></div>
+        <div class="year-era" data-era>d.C.</div>
+      </div>
+
+      <ol class="captions" data-captions></ol>
+
+      <div class="timeline" aria-hidden="true">
+        <div class="timeline-fill" data-fill></div>
+        <ul class="timeline-marks" data-marks></ul>
+      </div>
+
+      <div class="finale" data-finale>
+        <p class="eyebrow">Dal 2026, sulla stessa piazza</p>
+        <h2 class="finale-title">Epoche<span>Dimora storica</span></h2>
+        <p class="finale-text">Nove stanze dentro il palazzo che ha visto passare duemila anni.</p>
+        <a class="cta" href="#dopo">Prenota il tuo soggiorno</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="after" id="dopo">
+    <div class="after-inner">
+      <p class="eyebrow">Progetto concept</p>
+      <h2>Epoche non esiste. Castelvento nemmeno.</h2>
+      <p>Questo è un esercizio di design: un sito per una dimora storica immaginaria, raccontata attraverso la piazza che ha davanti. Le immagini sono generate con l'AI e non ritraggono luoghi reali.</p>
+      <p class="credits">Design e sviluppo: Francesco Pierfederici · 2026</p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.0/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
